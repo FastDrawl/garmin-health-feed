@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T19:34:05.018511+00:00",
-  "generated_local": "2026-11-28T13:34:05.018539-06:00",
+  "generated_at": "2026-11-28T19:49:58.937974+00:00",
+  "generated_local": "2026-11-28T13:49:58.937993-06:00",
   "latest": {
     "weight_kg": {
       "label": "Weight",
@@ -9,7 +9,7 @@
       "measured_date": "2026-11-28",
       "retrieved_at": "2026-11-28T18:34:07.118350+00:00",
       "source": "weight",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     "stress_avg": {
       "label": "Stress avg",
@@ -1247,35 +1247,35 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-11-28T19:34:04.502637+00:00",
+      "last_run_at": "2026-11-28T19:49:58.232099+00:00",
       "last_change_at": "2026-11-28T18:19:11.692836+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-11-28T19:34:04.659528+00:00",
+      "last_run_at": "2026-11-28T19:49:58.474849+00:00",
       "last_change_at": "2026-11-28T18:19:11.870738+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-11-28T19:34:04.837248+00:00",
+      "last_run_at": "2026-11-28T19:49:58.720265+00:00",
       "last_change_at": "2026-11-28T18:19:12.061484+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-11-28T19:34:04.924299+00:00",
+      "last_run_at": "2026-11-28T19:49:58.811003+00:00",
       "last_change_at": "2026-11-28T18:19:12.160082+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-11-28T19:34:04.968594+00:00",
+      "last_run_at": "2026-11-28T19:49:58.870972+00:00",
       "last_change_at": "2026-11-28T06:04:34.830521+00:00",
       "last_status": "ok",
       "last_error": null
