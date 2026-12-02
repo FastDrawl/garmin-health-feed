@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-02T09:51:33.627165+00:00",
-  "generated_local": "2026-12-02T03:51:33.627178-06:00",
+  "generated_at": "2026-12-02T10:05:09.808252+00:00",
+  "generated_local": "2026-12-02T04:05:09.808267-06:00",
   "latest": {
+    "step_goal": {
+      "label": "step_goal",
+      "unit": "",
+      "value": 12000.0,
+      "measured_date": "2026-12-02",
+      "retrieved_at": "2026-12-02T10:05:09.576299+00:00",
+      "source": "steps",
+      "freshness": "fresh"
+    },
     "spo2_7day_avg": {
       "label": "spo2_7day_avg",
       "unit": "",
@@ -37,15 +46,6 @@
       "retrieved_at": "2026-12-02T07:13:42.450520+00:00",
       "source": "daily_summaries",
       "freshness": "stale"
-    },
-    "step_goal": {
-      "label": "step_goal",
-      "unit": "",
-      "value": 12000.0,
-      "measured_date": "2026-12-01",
-      "retrieved_at": "2026-12-01T08:26:47.378906+00:00",
-      "source": "steps",
-      "freshness": "old"
     },
     "spo2_min": {
       "label": "spo2_min",
@@ -1259,70 +1259,70 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-02T09:51:32.709139+00:00",
+      "last_run_at": "2026-12-02T10:05:08.572356+00:00",
       "last_change_at": "2026-12-02T09:51:32.709139+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-02T09:51:32.949189+00:00",
+      "last_run_at": "2026-12-02T10:05:08.827000+00:00",
       "last_change_at": "2026-12-02T09:51:32.949189+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-02T09:51:33.316327+00:00",
+      "last_run_at": "2026-12-02T10:05:09.082390+00:00",
       "last_change_at": "2026-12-02T09:51:33.316327+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-02T09:51:33.442432+00:00",
+      "last_run_at": "2026-12-02T10:05:09.210968+00:00",
       "last_change_at": "2026-12-02T09:51:33.442432+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-02T09:51:33.581501+00:00",
+      "last_run_at": "2026-12-02T10:05:09.336367+00:00",
       "last_change_at": "2026-12-02T06:04:17.436049+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "sleep_summaries": {
       "endpoint": "sleep_summaries",
-      "last_run_at": "2026-12-02T08:03:32.434256+00:00",
+      "last_run_at": "2026-12-02T10:05:09.439419+00:00",
       "last_change_at": "2026-12-02T08:03:32.434256+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "hrv_summaries": {
       "endpoint": "hrv_summaries",
-      "last_run_at": "2026-12-02T08:03:32.471930+00:00",
+      "last_run_at": "2026-12-02T10:05:09.509947+00:00",
       "last_change_at": null,
       "last_status": "no-data",
       "last_error": null
     },
     "steps": {
       "endpoint": "steps",
-      "last_run_at": "2026-12-02T08:03:32.517239+00:00",
-      "last_change_at": "2026-12-02T08:03:32.517239+00:00",
+      "last_run_at": "2026-12-02T10:05:09.578448+00:00",
+      "last_change_at": "2026-12-02T10:05:09.578448+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "stress": {
       "endpoint": "stress",
-      "last_run_at": "2026-12-02T08:03:32.562038+00:00",
-      "last_change_at": "2026-12-02T08:03:32.562038+00:00",
+      "last_run_at": "2026-12-02T10:05:09.644133+00:00",
+      "last_change_at": "2026-12-02T10:05:09.644133+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "weight": {
       "endpoint": "weight",
-      "last_run_at": "2026-12-02T08:03:32.683623+00:00",
+      "last_run_at": "2026-12-02T10:05:09.769585+00:00",
       "last_change_at": "2026-12-02T08:03:32.683623+00:00",
       "last_status": "ok",
       "last_error": null
