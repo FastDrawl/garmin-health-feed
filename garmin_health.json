@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T14:49:17.848487+00:00",
-  "generated_local": "2026-12-03T08:49:17.848512-06:00",
+  "generated_at": "2026-12-03T15:04:27.219283+00:00",
+  "generated_local": "2026-12-03T09:04:27.219326-06:00",
   "latest": {
     "stress_avg": {
       "label": "Stress avg",
@@ -160,7 +160,7 @@
       "unit": "/100",
       "value": 62.0,
       "measured_date": "2026-12-02",
-      "retrieved_at": "2026-12-03T14:49:17.692515+00:00",
+      "retrieved_at": "2026-12-03T15:04:27.079408+00:00",
       "source": "body_battery",
       "freshness": "fresh"
     },
@@ -1263,35 +1263,35 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-03T14:49:17.267272+00:00",
+      "last_run_at": "2026-12-03T15:04:26.590073+00:00",
       "last_change_at": "2026-12-03T07:20:13.336348+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-03T14:49:17.446239+00:00",
+      "last_run_at": "2026-12-03T15:04:26.783564+00:00",
       "last_change_at": "2026-12-03T07:20:13.492563+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-03T14:49:17.621326+00:00",
+      "last_run_at": "2026-12-03T15:04:26.972589+00:00",
       "last_change_at": "2026-12-03T07:20:13.824098+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-03T14:49:17.696067+00:00",
+      "last_run_at": "2026-12-03T15:04:27.083070+00:00",
       "last_change_at": "2026-12-03T07:20:13.922522+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-03T14:49:17.757372+00:00",
+      "last_run_at": "2026-12-03T15:04:27.140548+00:00",
       "last_change_at": "2026-12-03T06:04:08.120400+00:00",
       "last_status": "ok",
       "last_error": null
