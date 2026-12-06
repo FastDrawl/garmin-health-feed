@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T17:19:22.432180+00:00",
-  "generated_local": "2026-12-06T11:19:22.432211-06:00",
+  "generated_at": "2026-12-06T18:34:04.029971+00:00",
+  "generated_local": "2026-12-06T12:34:04.030000-06:00",
   "latest": {
     "stress_avg": {
       "label": "Stress avg",
@@ -27,7 +27,7 @@
       "measured_date": "2026-12-06",
       "retrieved_at": "2026-12-06T17:19:22.268349+00:00",
       "source": "steps",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     "spo2_min": {
       "label": "spo2_min",
@@ -1275,35 +1275,35 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-06T17:19:21.636090+00:00",
+      "last_run_at": "2026-12-06T18:34:03.314908+00:00",
       "last_change_at": "2026-12-06T16:04:04.537091+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-06T17:19:21.774373+00:00",
+      "last_run_at": "2026-12-06T18:34:03.562312+00:00",
       "last_change_at": "2026-12-06T16:04:04.686488+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-06T17:19:21.969409+00:00",
+      "last_run_at": "2026-12-06T18:34:03.796353+00:00",
       "last_change_at": "2026-12-06T16:04:04.876875+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-06T17:19:22.051396+00:00",
+      "last_run_at": "2026-12-06T18:34:03.921194+00:00",
       "last_change_at": "2026-12-06T16:04:04.980319+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-06T17:19:22.095971+00:00",
+      "last_run_at": "2026-12-06T18:34:03.975505+00:00",
       "last_change_at": "2026-12-06T06:05:12.414781+00:00",
       "last_status": "ok",
       "last_error": null
