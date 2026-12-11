@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-12-11T08:05:30.192620+00:00",
-  "generated_local": "2026-12-11T02:05:30.192635-06:00",
+  "generated_at": "2026-12-11T08:59:27.347652+00:00",
+  "generated_local": "2026-12-11T02:59:27.347668-06:00",
   "latest": {
+    "step_goal": {
+      "label": "step_goal",
+      "unit": "",
+      "value": 12000.0,
+      "measured_date": "2026-12-11",
+      "retrieved_at": "2026-12-11T08:59:27.246444+00:00",
+      "source": "steps",
+      "freshness": "fresh"
+    },
+    "spo2_7day_avg": {
+      "label": "spo2_7day_avg",
+      "unit": "",
+      "value": 93.83333333333333,
+      "measured_date": "2026-12-11",
+      "retrieved_at": "2026-12-11T08:59:26.966409+00:00",
+      "source": "spo2_daily",
+      "freshness": "fresh"
+    },
+    "calories_total": {
+      "label": "Calories",
+      "unit": "kcal",
+      "value": 249.0,
+      "measured_date": "2026-12-11",
+      "retrieved_at": "2026-12-11T08:59:26.623601+00:00",
+      "source": "daily_summaries",
+      "freshness": "fresh"
+    },
     "weight_kg": {
       "label": "Weight",
       "unit": "kg",
@@ -29,15 +56,6 @@
       "source": "daily_summaries",
       "freshness": "stale"
     },
-    "step_goal": {
-      "label": "step_goal",
-      "unit": "",
-      "value": 12000.0,
-      "measured_date": "2026-12-10",
-      "retrieved_at": "2026-12-10T16:04:20.575585+00:00",
-      "source": "steps",
-      "freshness": "stale"
-    },
     "spo2_min": {
       "label": "spo2_min",
       "unit": "",
@@ -63,15 +81,6 @@
       "measured_date": "2026-12-10",
       "retrieved_at": "2026-12-11T06:55:24.867449+00:00",
       "source": "daily_summaries",
-      "freshness": "stale"
-    },
-    "spo2_7day_avg": {
-      "label": "spo2_7day_avg",
-      "unit": "",
-      "value": 94.14285714285714,
-      "measured_date": "2026-12-10",
-      "retrieved_at": "2026-12-11T06:55:25.134110+00:00",
-      "source": "spo2_daily",
       "freshness": "stale"
     },
     "resting_hr": {
@@ -132,15 +141,6 @@
       "label": "distance_m",
       "unit": "",
       "value": 1156.0,
-      "measured_date": "2026-12-10",
-      "retrieved_at": "2026-12-11T06:55:24.867449+00:00",
-      "source": "daily_summaries",
-      "freshness": "stale"
-    },
-    "calories_total": {
-      "label": "Calories",
-      "unit": "kcal",
-      "value": 2272.0,
       "measured_date": "2026-12-10",
       "retrieved_at": "2026-12-11T06:55:24.867449+00:00",
       "source": "daily_summaries",
@@ -1059,10 +1059,6 @@
     ],
     "calories_total": [
       [
-        "2026-11-11",
-        2180.0
-      ],
-      [
         "2026-11-12",
         2180.0
       ],
@@ -1177,6 +1173,10 @@
       [
         "2026-12-10",
         2272.0
+      ],
+      [
+        "2026-12-11",
+        249.0
       ]
     ]
   },
@@ -1295,70 +1295,70 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-11T08:05:29.629659+00:00",
-      "last_change_at": "2026-12-11T06:55:24.879110+00:00",
+      "last_run_at": "2026-12-11T08:59:26.627774+00:00",
+      "last_change_at": "2026-12-11T08:59:26.627774+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-11T08:05:29.805328+00:00",
-      "last_change_at": "2026-12-11T06:55:25.015481+00:00",
+      "last_run_at": "2026-12-11T08:59:26.809851+00:00",
+      "last_change_at": "2026-12-11T08:59:26.809851+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-11T08:05:29.984076+00:00",
-      "last_change_at": "2026-12-11T06:55:25.251827+00:00",
+      "last_run_at": "2026-12-11T08:59:26.969832+00:00",
+      "last_change_at": "2026-12-11T08:59:26.969832+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-11T08:05:30.100538+00:00",
-      "last_change_at": "2026-12-11T06:55:25.333184+00:00",
+      "last_run_at": "2026-12-11T08:59:27.048444+00:00",
+      "last_change_at": "2026-12-11T08:59:27.048444+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-11T08:05:30.146854+00:00",
+      "last_run_at": "2026-12-11T08:59:27.087998+00:00",
       "last_change_at": "2026-12-11T06:00:10.398827+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "sleep_summaries": {
       "endpoint": "sleep_summaries",
-      "last_run_at": "2026-12-11T06:55:25.435988+00:00",
+      "last_run_at": "2026-12-11T08:59:27.161782+00:00",
       "last_change_at": "2026-12-11T06:55:25.435988+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "hrv_summaries": {
       "endpoint": "hrv_summaries",
-      "last_run_at": "2026-12-11T06:55:25.473315+00:00",
+      "last_run_at": "2026-12-11T08:59:27.201777+00:00",
       "last_change_at": null,
       "last_status": "no-data",
       "last_error": null
     },
     "steps": {
       "endpoint": "steps",
-      "last_run_at": "2026-12-11T06:55:25.512129+00:00",
-      "last_change_at": "2026-12-11T06:55:25.512129+00:00",
+      "last_run_at": "2026-12-11T08:59:27.249608+00:00",
+      "last_change_at": "2026-12-11T08:59:27.249608+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "stress": {
       "endpoint": "stress",
-      "last_run_at": "2026-12-11T06:55:25.549455+00:00",
-      "last_change_at": "2026-12-11T06:55:25.549455+00:00",
+      "last_run_at": "2026-12-11T08:59:27.290528+00:00",
+      "last_change_at": "2026-12-11T08:59:27.290528+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "weight": {
       "endpoint": "weight",
-      "last_run_at": "2026-12-11T06:55:25.596681+00:00",
+      "last_run_at": "2026-12-11T08:59:27.332775+00:00",
       "last_change_at": "2026-12-11T06:55:25.596681+00:00",
       "last_status": "ok",
       "last_error": null
