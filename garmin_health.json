@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-13T19:19:07.806719+00:00",
-  "generated_local": "2026-12-13T13:19:07.806740-06:00",
+  "generated_at": "2026-12-13T19:49:22.437947+00:00",
+  "generated_local": "2026-12-13T13:49:22.437960-06:00",
   "latest": {
+    "stress_avg": {
+      "label": "Stress avg",
+      "unit": "/100",
+      "value": 45.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.852421+00:00",
+      "source": "daily_summaries",
+      "freshness": "fresh"
+    },
     "steps": {
       "label": "Steps",
       "unit": "",
@@ -20,14 +29,95 @@
       "source": "steps",
       "freshness": "stale"
     },
+    "spo2_min": {
+      "label": "spo2_min",
+      "unit": "",
+      "value": 90.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.852421+00:00",
+      "source": "daily_summaries",
+      "freshness": "fresh"
+    },
+    "spo2_latest": {
+      "label": "spo2_latest",
+      "unit": "",
+      "value": 91.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:22.142307+00:00",
+      "source": "spo2_daily",
+      "freshness": "fresh"
+    },
+    "spo2_avg": {
+      "label": "SpO2 average",
+      "unit": "%",
+      "value": 90.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.852421+00:00",
+      "source": "daily_summaries",
+      "freshness": "fresh"
+    },
     "spo2_7day_avg": {
       "label": "spo2_7day_avg",
       "unit": "",
-      "value": 93.5,
+      "value": 93.0,
       "measured_date": "2026-12-12",
-      "retrieved_at": "2026-12-12T19:04:30.210931+00:00",
+      "retrieved_at": "2026-12-13T19:49:22.142307+00:00",
       "source": "spo2_daily",
-      "freshness": "old"
+      "freshness": "fresh"
+    },
+    "resting_hr": {
+      "label": "Resting heart rate",
+      "unit": "bpm",
+      "value": 62.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.852421+00:00",
+      "source": "daily_summaries",
+      "freshness": "fresh"
+    },
+    "respiration_avg": {
+      "label": "Respiration",
+      "unit": "/min",
+      "value": 15.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.852421+00:00",
+      "source": "daily_summaries",
+      "freshness": "fresh"
+    },
+    "hr_min": {
+      "label": "hr_min",
+      "unit": "",
+      "value": 62.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.852421+00:00",
+      "source": "daily_summaries",
+      "freshness": "fresh"
+    },
+    "hr_max": {
+      "label": "hr_max",
+      "unit": "",
+      "value": 107.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.852421+00:00",
+      "source": "daily_summaries",
+      "freshness": "fresh"
+    },
+    "hr_latest_at": {
+      "label": "hr_latest_at",
+      "unit": "",
+      "value": "2026-12-13T02:00:00+00:00",
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.961817+00:00",
+      "source": "heart_rate_daily",
+      "freshness": "fresh"
+    },
+    "hr_latest": {
+      "label": "Heart rate now",
+      "unit": "bpm",
+      "value": 62.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.961817+00:00",
+      "source": "heart_rate_daily",
+      "freshness": "fresh"
     },
     "distance_m": {
       "label": "distance_m",
@@ -41,146 +131,56 @@
     "calories_total": {
       "label": "Calories",
       "unit": "kcal",
-      "value": 1832.0,
+      "value": 2253.0,
       "measured_date": "2026-12-12",
-      "retrieved_at": "2026-12-13T01:49:08.321612+00:00",
+      "retrieved_at": "2026-12-13T19:49:21.852421+00:00",
       "source": "daily_summaries",
-      "freshness": "stale"
-    },
-    "stress_avg": {
-      "label": "Stress avg",
-      "unit": "/100",
-      "value": 44.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-12T19:04:29.869444+00:00",
-      "source": "daily_summaries",
-      "freshness": "old"
-    },
-    "spo2_min": {
-      "label": "spo2_min",
-      "unit": "",
-      "value": 89.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-12T19:04:29.869444+00:00",
-      "source": "daily_summaries",
-      "freshness": "old"
-    },
-    "spo2_latest": {
-      "label": "spo2_latest",
-      "unit": "",
-      "value": 90.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-12T19:04:30.137446+00:00",
-      "source": "spo2_daily",
-      "freshness": "old"
-    },
-    "spo2_avg": {
-      "label": "SpO2 average",
-      "unit": "%",
-      "value": 92.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-12T19:04:29.869444+00:00",
-      "source": "daily_summaries",
-      "freshness": "old"
-    },
-    "resting_hr": {
-      "label": "Resting heart rate",
-      "unit": "bpm",
-      "value": 58.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-11T15:04:17.751204+00:00",
-      "source": "daily_summaries",
-      "freshness": "old"
-    },
-    "respiration_avg": {
-      "label": "Respiration",
-      "unit": "/min",
-      "value": 15.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-12T19:04:29.869444+00:00",
-      "source": "daily_summaries",
-      "freshness": "old"
-    },
-    "hr_min": {
-      "label": "hr_min",
-      "unit": "",
-      "value": 56.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-11T15:04:17.751204+00:00",
-      "source": "daily_summaries",
-      "freshness": "old"
-    },
-    "hr_max": {
-      "label": "hr_max",
-      "unit": "",
-      "value": 129.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-11T20:57:25.487065+00:00",
-      "source": "daily_summaries",
-      "freshness": "old"
-    },
-    "hr_latest_at": {
-      "label": "hr_latest_at",
-      "unit": "",
-      "value": "2026-12-12T01:58:00+00:00",
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-12T19:04:29.961786+00:00",
-      "source": "heart_rate_daily",
-      "freshness": "old"
-    },
-    "hr_latest": {
-      "label": "Heart rate now",
-      "unit": "bpm",
-      "value": 95.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-12T19:04:29.961786+00:00",
-      "source": "heart_rate_daily",
-      "freshness": "old"
+      "freshness": "fresh"
     },
     "body_battery_min": {
       "label": "body_battery_min",
       "unit": "",
-      "value": 31.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-12T19:04:30.299466+00:00",
+      "value": 33.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:22.330143+00:00",
       "source": "body_battery",
-      "freshness": "old"
+      "freshness": "fresh"
     },
     "body_battery_max": {
       "label": "body_battery_max",
       "unit": "",
-      "value": 92.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-11T15:04:18.190246+00:00",
+      "value": 34.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:22.330143+00:00",
       "source": "body_battery",
-      "freshness": "old"
+      "freshness": "fresh"
     },
     "body_battery_latest": {
       "label": "Body Battery",
       "unit": "/100",
-      "value": 31.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-12T19:04:29.869444+00:00",
+      "value": 33.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.852421+00:00",
       "source": "daily_summaries",
-      "freshness": "old"
+      "freshness": "fresh"
     },
     "body_battery_drained": {
       "label": "body_battery_drained",
       "unit": "",
-      "value": 62.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-12T19:04:29.869444+00:00",
+      "value": 1.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.852421+00:00",
       "source": "daily_summaries",
-      "freshness": "old"
+      "freshness": "fresh"
     },
     "body_battery_charged": {
       "label": "body_battery_charged",
       "unit": "",
-      "value": 3.0,
-      "measured_date": "2026-12-11",
-      "retrieved_at": "2026-12-11T15:04:17.751204+00:00",
+      "value": 0.0,
+      "measured_date": "2026-12-12",
+      "retrieved_at": "2026-12-13T19:49:21.852421+00:00",
       "source": "daily_summaries",
-      "freshness": "old"
+      "freshness": "fresh"
     },
     "weight_kg": {
       "label": "Weight",
@@ -194,10 +194,6 @@
   },
   "series": {
     "resting_hr": [
-      [
-        "2026-11-07",
-        69.0
-      ],
       [
         "2026-11-09",
         73.0
@@ -313,6 +309,10 @@
       [
         "2026-12-11",
         58.0
+      ],
+      [
+        "2026-12-12",
+        62.0
       ]
     ],
     "hr_latest": [
@@ -415,13 +415,13 @@
       [
         "2026-12-11",
         95.0
+      ],
+      [
+        "2026-12-12",
+        62.0
       ]
     ],
     "spo2_avg": [
-      [
-        "2026-11-01",
-        93.0
-      ],
       [
         "2026-11-02",
         92.0
@@ -537,13 +537,13 @@
       [
         "2026-12-11",
         92.0
+      ],
+      [
+        "2026-12-12",
+        90.0
       ]
     ],
     "body_battery_latest": [
-      [
-        "2026-11-08",
-        49.0
-      ],
       [
         "2026-11-09",
         60.0
@@ -659,13 +659,13 @@
       [
         "2026-12-11",
         31.0
+      ],
+      [
+        "2026-12-12",
+        33.0
       ]
     ],
     "stress_avg": [
-      [
-        "2026-11-10",
-        -1.0
-      ],
       [
         "2026-11-11",
         -1.0
@@ -781,13 +781,13 @@
       [
         "2026-12-11",
         44.0
+      ],
+      [
+        "2026-12-12",
+        45.0
       ]
     ],
     "respiration_avg": [
-      [
-        "2026-11-08",
-        14.0
-      ],
       [
         "2026-11-09",
         17.0
@@ -902,6 +902,10 @@
       ],
       [
         "2026-12-11",
+        15.0
+      ],
+      [
+        "2026-12-12",
         15.0
       ]
     ],
@@ -1180,7 +1184,7 @@
       ],
       [
         "2026-12-12",
-        1832.0
+        2253.0
       ]
     ]
   },
@@ -1299,70 +1303,70 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-13T19:19:07.370501+00:00",
-      "last_change_at": "2026-12-13T06:04:14.168210+00:00",
+      "last_run_at": "2026-12-13T19:49:21.869661+00:00",
+      "last_change_at": "2026-12-13T19:49:21.869661+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-13T19:19:07.490442+00:00",
-      "last_change_at": "2026-12-13T06:04:14.312335+00:00",
+      "last_run_at": "2026-12-13T19:49:22.018202+00:00",
+      "last_change_at": "2026-12-13T19:49:22.018202+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-13T19:19:07.618967+00:00",
-      "last_change_at": "2026-12-13T06:04:14.452842+00:00",
+      "last_run_at": "2026-12-13T19:49:22.209482+00:00",
+      "last_change_at": "2026-12-13T19:49:22.209482+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-13T19:19:07.704226+00:00",
-      "last_change_at": "2026-12-13T06:04:14.564092+00:00",
+      "last_run_at": "2026-12-13T19:49:22.337089+00:00",
+      "last_change_at": "2026-12-13T19:49:22.337089+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-13T19:19:07.755657+00:00",
+      "last_run_at": "2026-12-13T19:49:22.381038+00:00",
       "last_change_at": "2026-12-13T06:04:14.617206+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "sleep_summaries": {
       "endpoint": "sleep_summaries",
-      "last_run_at": "2026-12-13T17:19:58.264134+00:00",
+      "last_run_at": "2026-12-13T19:34:04.821341+00:00",
       "last_change_at": "2026-12-13T06:40:23.320573+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "hrv_summaries": {
       "endpoint": "hrv_summaries",
-      "last_run_at": "2026-12-13T17:19:58.352922+00:00",
+      "last_run_at": "2026-12-13T19:34:04.874034+00:00",
       "last_change_at": null,
       "last_status": "no-data",
       "last_error": null
     },
     "steps": {
       "endpoint": "steps",
-      "last_run_at": "2026-12-13T17:19:58.405039+00:00",
+      "last_run_at": "2026-12-13T19:34:04.921501+00:00",
       "last_change_at": "2026-12-13T06:40:23.939321+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "stress": {
       "endpoint": "stress",
-      "last_run_at": "2026-12-13T17:19:58.447247+00:00",
+      "last_run_at": "2026-12-13T19:34:04.979449+00:00",
       "last_change_at": "2026-12-13T06:40:24.026804+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "weight": {
       "endpoint": "weight",
-      "last_run_at": "2026-12-13T17:19:58.523367+00:00",
+      "last_run_at": "2026-12-13T19:34:05.046324+00:00",
       "last_change_at": "2026-12-13T06:40:24.244345+00:00",
       "last_status": "ok",
       "last_error": null
