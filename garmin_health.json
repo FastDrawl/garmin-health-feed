@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T16:20:02.422838+00:00",
-  "generated_local": "2026-12-14T10:20:02.422872-06:00",
+  "generated_at": "2026-12-14T16:49:12.373952+00:00",
+  "generated_local": "2026-12-14T10:49:12.373978-06:00",
   "latest": {
     "stress_avg": {
       "label": "Stress avg",
@@ -19,6 +19,15 @@
       "retrieved_at": "2026-12-14T15:04:25.952463+00:00",
       "source": "daily_summaries",
       "freshness": "stale"
+    },
+    "step_goal": {
+      "label": "step_goal",
+      "unit": "",
+      "value": 12000.0,
+      "measured_date": "2026-12-14",
+      "retrieved_at": "2026-12-14T16:49:12.118560+00:00",
+      "source": "steps",
+      "freshness": "fresh"
     },
     "spo2_7day_avg": {
       "label": "spo2_7day_avg",
@@ -144,15 +153,6 @@
       "measured_date": "2026-12-14",
       "retrieved_at": "2026-12-14T15:04:25.952463+00:00",
       "source": "daily_summaries",
-      "freshness": "stale"
-    },
-    "step_goal": {
-      "label": "step_goal",
-      "unit": "",
-      "value": 12000.0,
-      "measured_date": "2026-12-13",
-      "retrieved_at": "2026-12-14T08:08:32.839239+00:00",
-      "source": "steps",
       "freshness": "stale"
     },
     "spo2_min": {
@@ -1194,6 +1194,28 @@
   },
   "activities": [
     {
+      "activity_id": 25394025166,
+      "start_time": "2026-12-14T10:36:53.0",
+      "activity_type": "trail_running",
+      "activity_name": "Trail Running",
+      "distance_m": 0.7,
+      "duration_s": 347.885,
+      "calories": 64,
+      "avg_hr": 135.0,
+      "max_hr": 150.0
+    },
+    {
+      "activity_id": 25393964348,
+      "start_time": "2026-12-14T09:45:05.0",
+      "activity_type": "strength_training",
+      "activity_name": "Gravl",
+      "distance_m": null,
+      "duration_s": 3080.03,
+      "calories": 372,
+      "avg_hr": 117.0,
+      "max_hr": 148.0
+    },
+    {
       "activity_id": 25364296613,
       "start_time": "2026-12-11T10:19:58.0",
       "activity_type": "strength_training",
@@ -1280,97 +1302,75 @@
       "calories": 339,
       "avg_hr": 119.0,
       "max_hr": 158.0
-    },
-    {
-      "activity_id": 24802922533,
-      "start_time": "2026-10-21T08:11:08.0",
-      "activity_type": "trail_running",
-      "activity_name": "Des Moines County Trail Running",
-      "distance_m": 1535.71,
-      "duration_s": 1563.67,
-      "calories": 113,
-      "avg_hr": 85.0,
-      "max_hr": 105.0
-    },
-    {
-      "activity_id": 24797020645,
-      "start_time": "2026-10-20T18:17:07.0",
-      "activity_type": "trail_running",
-      "activity_name": "Des Moines County Trail Running",
-      "distance_m": 548.03,
-      "duration_s": 497.56,
-      "calories": 38,
-      "avg_hr": 75.0,
-      "max_hr": 103.0
     }
   ],
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-14T16:20:01.766909+00:00",
-      "last_change_at": "2026-12-14T15:04:25.967508+00:00",
+      "last_run_at": "2026-12-14T16:49:10.535327+00:00",
+      "last_change_at": "2026-12-14T16:49:10.535327+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-14T16:20:01.995481+00:00",
+      "last_run_at": "2026-12-14T16:49:10.769106+00:00",
       "last_change_at": "2026-12-14T15:04:26.165071+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-14T16:20:02.198173+00:00",
+      "last_run_at": "2026-12-14T16:49:11.032159+00:00",
       "last_change_at": "2026-12-14T15:04:26.378484+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-14T16:20:02.304176+00:00",
+      "last_run_at": "2026-12-14T16:49:11.170257+00:00",
       "last_change_at": "2026-12-14T15:04:26.486849+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-14T16:20:02.354925+00:00",
-      "last_change_at": "2026-12-14T06:08:20.131512+00:00",
+      "last_run_at": "2026-12-14T16:49:11.298025+00:00",
+      "last_change_at": "2026-12-14T16:49:11.298025+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "sleep_summaries": {
       "endpoint": "sleep_summaries",
-      "last_run_at": "2026-12-14T14:49:04.096972+00:00",
-      "last_change_at": "2026-12-14T14:49:04.096972+00:00",
+      "last_run_at": "2026-12-14T16:49:11.905720+00:00",
+      "last_change_at": "2026-12-14T16:49:11.905720+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "hrv_summaries": {
       "endpoint": "hrv_summaries",
-      "last_run_at": "2026-12-14T14:49:04.140994+00:00",
+      "last_run_at": "2026-12-14T16:49:12.027419+00:00",
       "last_change_at": null,
       "last_status": "no-data",
       "last_error": null
     },
     "steps": {
       "endpoint": "steps",
-      "last_run_at": "2026-12-14T14:49:04.180754+00:00",
-      "last_change_at": "2026-12-14T08:08:32.841579+00:00",
+      "last_run_at": "2026-12-14T16:49:12.121655+00:00",
+      "last_change_at": "2026-12-14T16:49:12.121655+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "stress": {
       "endpoint": "stress",
-      "last_run_at": "2026-12-14T14:49:04.226517+00:00",
-      "last_change_at": "2026-12-14T08:08:32.882964+00:00",
+      "last_run_at": "2026-12-14T16:49:12.237860+00:00",
+      "last_change_at": "2026-12-14T16:49:12.237860+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "weight": {
       "endpoint": "weight",
-      "last_run_at": "2026-12-14T14:49:04.272752+00:00",
+      "last_run_at": "2026-12-14T16:49:12.327600+00:00",
       "last_change_at": "2026-12-14T08:08:32.926482+00:00",
       "last_status": "ok",
       "last_error": null
