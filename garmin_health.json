@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-15T06:04:04.031643+00:00",
-  "generated_local": "2026-12-15T00:04:04.031657-06:00",
+  "generated_at": "2026-12-15T06:49:45.002786+00:00",
+  "generated_local": "2026-12-15T00:49:45.002811-06:00",
   "latest": {
     "stress_avg": {
       "label": "Stress avg",
       "unit": "/100",
-      "value": 48.0,
+      "value": 51.0,
       "measured_date": "2026-12-14",
-      "retrieved_at": "2026-12-14T23:12:04.123684+00:00",
+      "retrieved_at": "2026-12-15T06:49:44.513996+00:00",
       "source": "daily_summaries",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     "steps": {
       "label": "Steps",
       "unit": "",
-      "value": 3015.0,
+      "value": 3400.0,
       "measured_date": "2026-12-14",
-      "retrieved_at": "2026-12-14T23:12:04.123684+00:00",
+      "retrieved_at": "2026-12-15T06:49:44.513996+00:00",
       "source": "daily_summaries",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     "step_goal": {
       "label": "step_goal",
@@ -41,11 +41,11 @@
     "spo2_latest": {
       "label": "spo2_latest",
       "unit": "",
-      "value": 94.0,
+      "value": 95.0,
       "measured_date": "2026-12-14",
-      "retrieved_at": "2026-12-14T23:12:04.784960+00:00",
+      "retrieved_at": "2026-12-15T06:49:44.763490+00:00",
       "source": "spo2_daily",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     "spo2_avg": {
       "label": "SpO2 average",
@@ -104,47 +104,47 @@
     "hr_latest_at": {
       "label": "hr_latest_at",
       "unit": "",
-      "value": "2026-12-14T22:58:00+00:00",
+      "value": "2026-12-15T01:10:00+00:00",
       "measured_date": "2026-12-14",
-      "retrieved_at": "2026-12-14T23:12:04.480059+00:00",
+      "retrieved_at": "2026-12-15T06:49:44.603860+00:00",
       "source": "heart_rate_daily",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     "hr_latest": {
       "label": "Heart rate now",
       "unit": "bpm",
-      "value": 78.0,
+      "value": 101.0,
       "measured_date": "2026-12-14",
-      "retrieved_at": "2026-12-14T23:12:04.480059+00:00",
+      "retrieved_at": "2026-12-15T06:49:44.603860+00:00",
       "source": "heart_rate_daily",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     "distance_m": {
       "label": "distance_m",
       "unit": "",
-      "value": 2521.0,
+      "value": 2842.0,
       "measured_date": "2026-12-14",
-      "retrieved_at": "2026-12-14T23:12:04.123684+00:00",
+      "retrieved_at": "2026-12-15T06:49:44.513996+00:00",
       "source": "daily_summaries",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     "calories_total": {
       "label": "Calories",
       "unit": "kcal",
-      "value": 2116.0,
+      "value": 2806.0,
       "measured_date": "2026-12-14",
-      "retrieved_at": "2026-12-14T23:12:04.123684+00:00",
+      "retrieved_at": "2026-12-15T06:49:44.513996+00:00",
       "source": "daily_summaries",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     "body_battery_min": {
       "label": "body_battery_min",
       "unit": "",
-      "value": 38.0,
+      "value": 29.0,
       "measured_date": "2026-12-14",
-      "retrieved_at": "2026-12-14T23:12:04.934591+00:00",
+      "retrieved_at": "2026-12-15T06:49:44.884687+00:00",
       "source": "body_battery",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     "body_battery_max": {
       "label": "body_battery_max",
@@ -158,20 +158,20 @@
     "body_battery_latest": {
       "label": "Body Battery",
       "unit": "/100",
-      "value": 38.0,
+      "value": 29.0,
       "measured_date": "2026-12-14",
-      "retrieved_at": "2026-12-14T23:12:04.123684+00:00",
+      "retrieved_at": "2026-12-15T06:49:44.513996+00:00",
       "source": "daily_summaries",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     "body_battery_drained": {
       "label": "body_battery_drained",
       "unit": "",
-      "value": 47.0,
+      "value": 56.0,
       "measured_date": "2026-12-14",
-      "retrieved_at": "2026-12-14T23:12:04.123684+00:00",
+      "retrieved_at": "2026-12-15T06:49:44.513996+00:00",
       "source": "daily_summaries",
-      "freshness": "stale"
+      "freshness": "fresh"
     },
     "body_battery_charged": {
       "label": "body_battery_charged",
@@ -422,7 +422,7 @@
       ],
       [
         "2026-12-14",
-        78.0
+        101.0
       ]
     ],
     "spo2_avg": [
@@ -666,7 +666,7 @@
       ],
       [
         "2026-12-14",
-        38.0
+        29.0
       ]
     ],
     "stress_avg": [
@@ -788,7 +788,7 @@
       ],
       [
         "2026-12-14",
-        48.0
+        51.0
       ]
     ],
     "respiration_avg": [
@@ -1032,7 +1032,7 @@
       ],
       [
         "2026-12-14",
-        3015.0
+        3400.0
       ]
     ],
     "weight_kg": [
@@ -1188,7 +1188,7 @@
       ],
       [
         "2026-12-14",
-        2116.0
+        2806.0
       ]
     ]
   },
@@ -1307,35 +1307,35 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-15T06:04:03.438235+00:00",
-      "last_change_at": "2026-12-15T06:04:03.438235+00:00",
+      "last_run_at": "2026-12-15T06:49:44.521823+00:00",
+      "last_change_at": "2026-12-15T06:49:44.521823+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-15T06:04:03.632313+00:00",
-      "last_change_at": "2026-12-15T06:04:03.632313+00:00",
+      "last_run_at": "2026-12-15T06:49:44.656258+00:00",
+      "last_change_at": "2026-12-15T06:49:44.656258+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-15T06:04:03.818444+00:00",
-      "last_change_at": "2026-12-15T06:04:03.818444+00:00",
+      "last_run_at": "2026-12-15T06:49:44.814121+00:00",
+      "last_change_at": "2026-12-15T06:49:44.814121+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-15T06:04:03.883801+00:00",
-      "last_change_at": "2026-12-15T06:04:03.883801+00:00",
+      "last_run_at": "2026-12-15T06:49:44.894895+00:00",
+      "last_change_at": "2026-12-15T06:49:44.894895+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-15T06:04:03.949380+00:00",
+      "last_run_at": "2026-12-15T06:49:44.947616+00:00",
       "last_change_at": "2026-12-15T06:04:03.949380+00:00",
       "last_status": "ok",
       "last_error": null
