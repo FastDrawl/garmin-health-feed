@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T07:38:23.621324+00:00",
-  "generated_local": "2026-12-17T01:38:23.621352-06:00",
+  "generated_at": "2026-12-17T08:38:30.042379+00:00",
+  "generated_local": "2026-12-17T02:38:30.042388-06:00",
   "latest": {
     "stress_avg": {
       "label": "Stress avg",
@@ -10,6 +10,15 @@
       "retrieved_at": "2026-12-17T06:38:18.199040+00:00",
       "source": "daily_summaries",
       "freshness": "stale"
+    },
+    "step_goal": {
+      "label": "step_goal",
+      "unit": "",
+      "value": 12000.0,
+      "measured_date": "2026-12-17",
+      "retrieved_at": "2026-12-17T08:38:29.893922+00:00",
+      "source": "steps",
+      "freshness": "fresh"
     },
     "spo2_min": {
       "label": "spo2_min",
@@ -162,15 +171,6 @@
       "measured_date": "2026-12-16",
       "retrieved_at": "2026-12-17T06:38:18.199040+00:00",
       "source": "daily_summaries",
-      "freshness": "stale"
-    },
-    "step_goal": {
-      "label": "step_goal",
-      "unit": "",
-      "value": 12000.0,
-      "measured_date": "2026-12-16",
-      "retrieved_at": "2026-12-16T09:20:12.629602+00:00",
-      "source": "steps",
       "freshness": "stale"
     },
     "sleep_score": {
@@ -1433,70 +1433,70 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-17T07:38:22.892779+00:00",
+      "last_run_at": "2026-12-17T08:38:29.139517+00:00",
       "last_change_at": "2026-12-17T06:38:18.245960+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-17T07:38:23.088601+00:00",
+      "last_run_at": "2026-12-17T08:38:29.296357+00:00",
       "last_change_at": "2026-12-17T06:38:18.408292+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-17T07:38:23.361209+00:00",
+      "last_run_at": "2026-12-17T08:38:29.505919+00:00",
       "last_change_at": "2026-12-17T06:38:18.611739+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-17T07:38:23.465759+00:00",
+      "last_run_at": "2026-12-17T08:38:29.632254+00:00",
       "last_change_at": "2026-12-17T06:38:18.724132+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-17T07:38:23.512227+00:00",
+      "last_run_at": "2026-12-17T08:38:29.694388+00:00",
       "last_change_at": "2026-12-17T06:04:03.750110+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "sleep_summaries": {
       "endpoint": "sleep_summaries",
-      "last_run_at": "2026-12-17T06:19:39.465238+00:00",
+      "last_run_at": "2026-12-17T08:38:29.784050+00:00",
       "last_change_at": "2026-12-17T06:19:39.465238+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "hrv_summaries": {
       "endpoint": "hrv_summaries",
-      "last_run_at": "2026-12-17T06:19:39.519894+00:00",
+      "last_run_at": "2026-12-17T08:38:29.831582+00:00",
       "last_change_at": "2026-12-17T06:19:39.519894+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "steps": {
       "endpoint": "steps",
-      "last_run_at": "2026-12-17T06:19:39.563889+00:00",
-      "last_change_at": "2026-12-17T06:19:39.563889+00:00",
+      "last_run_at": "2026-12-17T08:38:29.897239+00:00",
+      "last_change_at": "2026-12-17T08:38:29.897239+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "stress": {
       "endpoint": "stress",
-      "last_run_at": "2026-12-17T06:19:39.608830+00:00",
-      "last_change_at": "2026-12-17T06:19:39.608830+00:00",
+      "last_run_at": "2026-12-17T08:38:29.944193+00:00",
+      "last_change_at": "2026-12-17T08:38:29.944193+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "weight": {
       "endpoint": "weight",
-      "last_run_at": "2026-12-17T06:19:39.674294+00:00",
+      "last_run_at": "2026-12-17T08:38:30.008866+00:00",
       "last_change_at": "2026-12-17T06:19:39.674294+00:00",
       "last_status": "ok",
       "last_error": null
