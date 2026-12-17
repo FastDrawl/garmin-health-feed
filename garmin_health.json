@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T23:18:51.033553+00:00",
-  "generated_local": "2026-12-17T17:18:51.033564-06:00",
+  "generated_at": "2026-12-17T23:35:03.875237+00:00",
+  "generated_local": "2026-12-17T17:35:03.875258-06:00",
   "latest": {
     "stress_avg": {
       "label": "Stress avg",
@@ -250,7 +250,7 @@
       "unit": "/100",
       "value": 42.0,
       "measured_date": "2026-12-17",
-      "retrieved_at": "2026-12-17T23:18:50.915927+00:00",
+      "retrieved_at": "2026-12-17T23:35:03.489411+00:00",
       "source": "body_battery",
       "freshness": "fresh"
     },
@@ -1449,70 +1449,70 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-17T23:18:50.481431+00:00",
+      "last_run_at": "2026-12-17T23:35:02.949263+00:00",
       "last_change_at": "2026-12-17T21:33:56.078646+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-17T23:18:50.632423+00:00",
+      "last_run_at": "2026-12-17T23:35:03.128124+00:00",
       "last_change_at": "2026-12-17T21:33:56.263892+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-17T23:18:50.821333+00:00",
+      "last_run_at": "2026-12-17T23:35:03.371111+00:00",
       "last_change_at": "2026-12-17T21:33:56.500137+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-17T23:18:50.918109+00:00",
+      "last_run_at": "2026-12-17T23:35:03.492142+00:00",
       "last_change_at": "2026-12-17T21:33:56.597747+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-17T23:18:50.973197+00:00",
+      "last_run_at": "2026-12-17T23:35:03.569669+00:00",
       "last_change_at": "2026-12-17T21:33:56.658986+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "sleep_summaries": {
       "endpoint": "sleep_summaries",
-      "last_run_at": "2026-12-17T21:33:56.732916+00:00",
+      "last_run_at": "2026-12-17T23:35:03.652815+00:00",
       "last_change_at": "2026-12-17T19:19:32.468503+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "hrv_summaries": {
       "endpoint": "hrv_summaries",
-      "last_run_at": "2026-12-17T21:33:56.830917+00:00",
+      "last_run_at": "2026-12-17T23:35:03.695729+00:00",
       "last_change_at": "2026-12-17T15:04:05.714066+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "steps": {
       "endpoint": "steps",
-      "last_run_at": "2026-12-17T21:33:56.879183+00:00",
+      "last_run_at": "2026-12-17T23:35:03.746041+00:00",
       "last_change_at": "2026-12-17T21:33:56.879183+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "stress": {
       "endpoint": "stress",
-      "last_run_at": "2026-12-17T21:33:56.928875+00:00",
+      "last_run_at": "2026-12-17T23:35:03.792682+00:00",
       "last_change_at": "2026-12-17T21:33:56.928875+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "weight": {
       "endpoint": "weight",
-      "last_run_at": "2026-12-17T21:33:56.976550+00:00",
+      "last_run_at": "2026-12-17T23:35:03.844075+00:00",
       "last_change_at": "2026-12-17T06:19:39.674294+00:00",
       "last_status": "ok",
       "last_error": null
