@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T15:17:16.702511+00:00",
-  "generated_local": "2026-12-19T09:17:16.702532-06:00",
+  "generated_at": "2026-12-19T16:06:31.684969+00:00",
+  "generated_local": "2026-12-19T10:06:31.684998-06:00",
   "latest": {
     "stress_avg": {
       "label": "Stress avg",
@@ -65,6 +65,69 @@
       "source": "spo2_daily",
       "freshness": "stale"
     },
+    "sleep_score": {
+      "label": "Sleep score",
+      "unit": "/100",
+      "value": 72.0,
+      "measured_date": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:06:31.155410+00:00",
+      "source": "sleep_summaries",
+      "freshness": "fresh"
+    },
+    "sleep_rem_min": {
+      "label": "sleep_rem_min",
+      "unit": "",
+      "value": 73.0,
+      "measured_date": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:06:31.155410+00:00",
+      "source": "sleep_summaries",
+      "freshness": "fresh"
+    },
+    "sleep_qualifier": {
+      "label": "sleep_qualifier",
+      "unit": "",
+      "value": "FAIR",
+      "measured_date": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:06:31.155410+00:00",
+      "source": "sleep_summaries",
+      "freshness": "fresh"
+    },
+    "sleep_light_min": {
+      "label": "sleep_light_min",
+      "unit": "",
+      "value": 282.0,
+      "measured_date": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:06:31.155410+00:00",
+      "source": "sleep_summaries",
+      "freshness": "fresh"
+    },
+    "sleep_hours": {
+      "label": "Sleep",
+      "unit": "h",
+      "value": 7.083333333333333,
+      "measured_date": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:06:31.155410+00:00",
+      "source": "sleep_summaries",
+      "freshness": "fresh"
+    },
+    "sleep_deep_min": {
+      "label": "sleep_deep_min",
+      "unit": "",
+      "value": 70.0,
+      "measured_date": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:06:31.155410+00:00",
+      "source": "sleep_summaries",
+      "freshness": "fresh"
+    },
+    "sleep_awake_min": {
+      "label": "sleep_awake_min",
+      "unit": "",
+      "value": 67.0,
+      "measured_date": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:06:31.155410+00:00",
+      "source": "sleep_summaries",
+      "freshness": "fresh"
+    },
     "resting_hr": {
       "label": "Resting heart rate",
       "unit": "bpm",
@@ -82,6 +145,42 @@
       "retrieved_at": "2026-12-19T13:34:02.594721+00:00",
       "source": "daily_summaries",
       "freshness": "stale"
+    },
+    "hrv_weekly_avg": {
+      "label": "HRV 7-day avg",
+      "unit": "ms",
+      "value": 29.0,
+      "measured_date": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:06:31.334415+00:00",
+      "source": "hrv_summaries",
+      "freshness": "fresh"
+    },
+    "hrv_status": {
+      "label": "HRV status",
+      "unit": "",
+      "value": "NONE",
+      "measured_date": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:06:31.334415+00:00",
+      "source": "hrv_summaries",
+      "freshness": "fresh"
+    },
+    "hrv_last_night": {
+      "label": "HRV last night",
+      "unit": "ms",
+      "value": 41.0,
+      "measured_date": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:06:31.334415+00:00",
+      "source": "hrv_summaries",
+      "freshness": "fresh"
+    },
+    "hrv_5min_high": {
+      "label": "hrv_5min_high",
+      "unit": "",
+      "value": 61.0,
+      "measured_date": "2026-12-19",
+      "retrieved_at": "2026-12-19T16:06:31.334415+00:00",
+      "source": "hrv_summaries",
+      "freshness": "fresh"
     },
     "hr_min": {
       "label": "hr_min",
@@ -160,7 +259,7 @@
       "unit": "/100",
       "value": 97.0,
       "measured_date": "2026-12-19",
-      "retrieved_at": "2026-12-19T15:17:16.550870+00:00",
+      "retrieved_at": "2026-12-19T16:06:30.899086+00:00",
       "source": "body_battery",
       "freshness": "fresh"
     },
@@ -181,96 +280,6 @@
       "retrieved_at": "2026-12-19T13:34:02.594721+00:00",
       "source": "daily_summaries",
       "freshness": "stale"
-    },
-    "sleep_score": {
-      "label": "Sleep score",
-      "unit": "/100",
-      "value": 55.0,
-      "measured_date": "2026-12-18",
-      "retrieved_at": "2026-12-18T14:31:28.383045+00:00",
-      "source": "sleep_summaries",
-      "freshness": "old"
-    },
-    "sleep_rem_min": {
-      "label": "sleep_rem_min",
-      "unit": "",
-      "value": 6.0,
-      "measured_date": "2026-12-18",
-      "retrieved_at": "2026-12-18T14:31:28.383045+00:00",
-      "source": "sleep_summaries",
-      "freshness": "old"
-    },
-    "sleep_qualifier": {
-      "label": "sleep_qualifier",
-      "unit": "",
-      "value": "POOR",
-      "measured_date": "2026-12-18",
-      "retrieved_at": "2026-12-18T14:31:28.383045+00:00",
-      "source": "sleep_summaries",
-      "freshness": "old"
-    },
-    "sleep_light_min": {
-      "label": "sleep_light_min",
-      "unit": "",
-      "value": 243.0,
-      "measured_date": "2026-12-18",
-      "retrieved_at": "2026-12-18T14:31:28.383045+00:00",
-      "source": "sleep_summaries",
-      "freshness": "old"
-    },
-    "sleep_hours": {
-      "label": "Sleep",
-      "unit": "h",
-      "value": 5.15,
-      "measured_date": "2026-12-18",
-      "retrieved_at": "2026-12-18T14:31:28.383045+00:00",
-      "source": "sleep_summaries",
-      "freshness": "old"
-    },
-    "sleep_deep_min": {
-      "label": "sleep_deep_min",
-      "unit": "",
-      "value": 60.0,
-      "measured_date": "2026-12-18",
-      "retrieved_at": "2026-12-18T14:31:28.383045+00:00",
-      "source": "sleep_summaries",
-      "freshness": "old"
-    },
-    "sleep_awake_min": {
-      "label": "sleep_awake_min",
-      "unit": "",
-      "value": 28.0,
-      "measured_date": "2026-12-18",
-      "retrieved_at": "2026-12-18T14:31:28.383045+00:00",
-      "source": "sleep_summaries",
-      "freshness": "old"
-    },
-    "hrv_status": {
-      "label": "HRV status",
-      "unit": "",
-      "value": "NONE",
-      "measured_date": "2026-12-18",
-      "retrieved_at": "2026-12-18T14:31:28.545107+00:00",
-      "source": "hrv_summaries",
-      "freshness": "old"
-    },
-    "hrv_last_night": {
-      "label": "HRV last night",
-      "unit": "ms",
-      "value": 31.0,
-      "measured_date": "2026-12-18",
-      "retrieved_at": "2026-12-18T14:31:28.545107+00:00",
-      "source": "hrv_summaries",
-      "freshness": "old"
-    },
-    "hrv_5min_high": {
-      "label": "hrv_5min_high",
-      "unit": "",
-      "value": 47.0,
-      "measured_date": "2026-12-18",
-      "retrieved_at": "2026-12-18T14:31:28.545107+00:00",
-      "source": "hrv_summaries",
-      "freshness": "old"
     },
     "weight_kg": {
       "label": "Weight",
@@ -539,6 +548,16 @@
       [
         "2026-12-18",
         31.0
+      ],
+      [
+        "2026-12-19",
+        41.0
+      ]
+    ],
+    "hrv_weekly_avg": [
+      [
+        "2026-12-19",
+        29.0
       ]
     ],
     "hrv_status": [
@@ -552,6 +571,10 @@
       ],
       [
         "2026-12-18",
+        "NONE"
+      ],
+      [
+        "2026-12-19",
         "NONE"
       ]
     ],
@@ -689,6 +712,10 @@
       [
         "2026-12-18",
         55.0
+      ],
+      [
+        "2026-12-19",
+        72.0
       ]
     ],
     "sleep_hours": [
@@ -703,6 +730,10 @@
       [
         "2026-12-18",
         5.15
+      ],
+      [
+        "2026-12-19",
+        7.083333333333333
       ]
     ],
     "body_battery_latest": [
@@ -1465,70 +1496,70 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-19T15:17:15.756647+00:00",
+      "last_run_at": "2026-12-19T16:06:29.886503+00:00",
       "last_change_at": "2026-12-19T13:48:59.944142+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-19T15:17:16.092355+00:00",
+      "last_run_at": "2026-12-19T16:06:30.373350+00:00",
       "last_change_at": "2026-12-19T13:49:00.188851+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-19T15:17:16.381927+00:00",
+      "last_run_at": "2026-12-19T16:06:30.765514+00:00",
       "last_change_at": "2026-12-19T13:49:00.458261+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-19T15:17:16.553375+00:00",
+      "last_run_at": "2026-12-19T16:06:30.902376+00:00",
       "last_change_at": "2026-12-19T13:49:00.596961+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-19T15:17:16.645553+00:00",
+      "last_run_at": "2026-12-19T16:06:31.009672+00:00",
       "last_change_at": "2026-12-19T06:05:04.304006+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "sleep_summaries": {
       "endpoint": "sleep_summaries",
-      "last_run_at": "2026-12-19T13:34:03.234322+00:00",
-      "last_change_at": "2026-12-19T07:08:33.374491+00:00",
+      "last_run_at": "2026-12-19T16:06:31.163261+00:00",
+      "last_change_at": "2026-12-19T16:06:31.163261+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "hrv_summaries": {
       "endpoint": "hrv_summaries",
-      "last_run_at": "2026-12-19T13:34:03.280498+00:00",
-      "last_change_at": "2026-12-19T07:08:33.420752+00:00",
+      "last_run_at": "2026-12-19T16:06:31.339781+00:00",
+      "last_change_at": "2026-12-19T16:06:31.339781+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "steps": {
       "endpoint": "steps",
-      "last_run_at": "2026-12-19T13:34:03.328442+00:00",
-      "last_change_at": "2026-12-19T13:34:03.328442+00:00",
+      "last_run_at": "2026-12-19T16:06:31.435470+00:00",
+      "last_change_at": "2026-12-19T16:06:31.435470+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "stress": {
       "endpoint": "stress",
-      "last_run_at": "2026-12-19T13:34:03.371961+00:00",
-      "last_change_at": "2026-12-19T13:34:03.371961+00:00",
+      "last_run_at": "2026-12-19T16:06:31.536227+00:00",
+      "last_change_at": "2026-12-19T16:06:31.536227+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "weight": {
       "endpoint": "weight",
-      "last_run_at": "2026-12-19T13:34:03.417120+00:00",
+      "last_run_at": "2026-12-19T16:06:31.640522+00:00",
       "last_change_at": "2026-12-19T07:08:33.558440+00:00",
       "last_status": "ok",
       "last_error": null
