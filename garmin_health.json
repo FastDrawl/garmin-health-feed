@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T17:49:13.864001+00:00",
-  "generated_local": "2026-12-20T11:49:13.864023-06:00",
+  "generated_at": "2026-12-20T18:49:27.598486+00:00",
+  "generated_local": "2026-12-20T12:49:27.598500-06:00",
   "latest": {
     "stress_avg": {
       "label": "Stress avg",
@@ -27,7 +27,7 @@
       "measured_date": "2026-12-20",
       "retrieved_at": "2026-12-20T17:49:13.747758+00:00",
       "source": "steps",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     "spo2_7day_avg": {
       "label": "spo2_7day_avg",
@@ -1496,35 +1496,35 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-20T17:49:13.062149+00:00",
+      "last_run_at": "2026-12-20T18:49:26.716799+00:00",
       "last_change_at": "2026-12-20T16:19:21.282912+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-20T17:49:13.227640+00:00",
+      "last_run_at": "2026-12-20T18:49:27.000297+00:00",
       "last_change_at": "2026-12-20T16:19:21.431540+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-20T17:49:13.460434+00:00",
+      "last_run_at": "2026-12-20T18:49:27.313758+00:00",
       "last_change_at": "2026-12-20T16:19:21.605458+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-20T17:49:13.536374+00:00",
+      "last_run_at": "2026-12-20T18:49:27.451885+00:00",
       "last_change_at": "2026-12-20T16:19:21.764241+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-20T17:49:13.584598+00:00",
+      "last_run_at": "2026-12-20T18:49:27.540367+00:00",
       "last_change_at": "2026-12-20T06:04:00.328082+00:00",
       "last_status": "ok",
       "last_error": null
