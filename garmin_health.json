@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T23:04:11.530882+00:00",
-  "generated_local": "2026-12-21T17:04:11.530901-06:00",
+  "generated_at": "2026-12-21T23:19:01.243185+00:00",
+  "generated_local": "2026-12-21T17:19:01.243214-06:00",
   "latest": {
     "stress_avg": {
       "label": "Stress avg",
@@ -1399,6 +1399,17 @@
   },
   "activities": [
     {
+      "activity_id": 25467724995,
+      "start_time": "2026-12-21T16:03:23.0",
+      "activity_type": "strength_training",
+      "activity_name": "Gravl",
+      "distance_m": null,
+      "duration_s": 3960.188,
+      "calories": 639,
+      "avg_hr": 136.0,
+      "max_hr": 165.0
+    },
+    {
       "activity_id": 25426412164,
       "start_time": "2026-12-17T11:26:09.0",
       "activity_type": "trail_running",
@@ -1496,52 +1507,41 @@
       "calories": 305,
       "avg_hr": 100.0,
       "max_hr": 136.0
-    },
-    {
-      "activity_id": 25269204756,
-      "start_time": "2026-12-02T09:02:53.0",
-      "activity_type": "strength_training",
-      "activity_name": "Gravl",
-      "distance_m": null,
-      "duration_s": 2752.705,
-      "calories": 224,
-      "avg_hr": 97.0,
-      "max_hr": 138.0
     }
   ],
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-21T23:04:10.758467+00:00",
-      "last_change_at": "2026-12-21T21:59:55.357249+00:00",
+      "last_run_at": "2026-12-21T23:19:00.309329+00:00",
+      "last_change_at": "2026-12-21T23:19:00.309329+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-21T23:04:10.900901+00:00",
+      "last_run_at": "2026-12-21T23:19:00.527929+00:00",
       "last_change_at": "2026-12-21T21:59:55.614777+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-21T23:04:11.085099+00:00",
+      "last_run_at": "2026-12-21T23:19:00.799113+00:00",
       "last_change_at": "2026-12-21T21:59:55.928166+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-21T23:04:11.187709+00:00",
+      "last_run_at": "2026-12-21T23:19:00.926223+00:00",
       "last_change_at": "2026-12-21T21:59:56.061078+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-21T23:04:11.238046+00:00",
-      "last_change_at": "2026-12-21T06:05:15.106507+00:00",
+      "last_run_at": "2026-12-21T23:19:01.017504+00:00",
+      "last_change_at": "2026-12-21T23:19:01.017504+00:00",
       "last_status": "ok",
       "last_error": null
     },
