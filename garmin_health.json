@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T06:00:44.336264+00:00",
-  "generated_local": "2026-12-28T00:00:44.336274-06:00",
+  "generated_at": "2026-12-28T06:04:03.592937+00:00",
+  "generated_local": "2026-12-28T00:04:03.592944-06:00",
   "latest": {
     "steps": {
       "label": "Steps",
@@ -1520,38 +1520,38 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-28T06:00:11.368568+00:00",
-      "last_change_at": "2026-12-27T06:04:12.576563+00:00",
-      "last_status": "error",
-      "last_error": "POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE"
+      "last_run_at": "2026-12-28T06:04:03.156718+00:00",
+      "last_change_at": "2026-12-28T06:04:03.156718+00:00",
+      "last_status": "ok",
+      "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-28T06:00:19.706778+00:00",
-      "last_change_at": "2026-12-27T06:04:12.787438+00:00",
-      "last_status": "error",
-      "last_error": "POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE"
+      "last_run_at": "2026-12-28T06:04:03.321583+00:00",
+      "last_change_at": "2026-12-28T06:04:03.321583+00:00",
+      "last_status": "ok",
+      "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-28T06:00:27.864779+00:00",
-      "last_change_at": "2026-12-27T06:04:13.016869+00:00",
-      "last_status": "error",
-      "last_error": "POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE"
+      "last_run_at": "2026-12-28T06:04:03.443497+00:00",
+      "last_change_at": "2026-12-28T06:04:03.443497+00:00",
+      "last_status": "ok",
+      "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-28T06:00:36.055883+00:00",
-      "last_change_at": "2026-12-27T06:04:13.180611+00:00",
-      "last_status": "error",
-      "last_error": "POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE"
+      "last_run_at": "2026-12-28T06:04:03.496676+00:00",
+      "last_change_at": "2026-12-28T06:04:03.496676+00:00",
+      "last_status": "ok",
+      "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-28T06:00:44.277593+00:00",
-      "last_change_at": "2026-12-27T06:04:13.229191+00:00",
-      "last_status": "error",
-      "last_error": "POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE"
+      "last_run_at": "2026-12-28T06:04:03.543136+00:00",
+      "last_change_at": "2026-12-28T06:04:03.543136+00:00",
+      "last_status": "ok",
+      "last_error": null
     },
     "sleep_summaries": {
       "endpoint": "sleep_summaries",
