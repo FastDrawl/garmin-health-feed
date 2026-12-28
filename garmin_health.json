@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T19:49:11.535669+00:00",
-  "generated_local": "2026-12-27T13:49:11.535699-06:00",
+  "generated_at": "2026-12-28T06:00:44.336264+00:00",
+  "generated_local": "2026-12-28T00:00:44.336274-06:00",
   "latest": {
     "steps": {
       "label": "Steps",
@@ -1520,70 +1520,70 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-27T19:49:10.985337+00:00",
+      "last_run_at": "2026-12-28T06:00:11.368568+00:00",
       "last_change_at": "2026-12-27T06:04:12.576563+00:00",
-      "last_status": "ok",
-      "last_error": null
+      "last_status": "error",
+      "last_error": "POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE"
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-27T19:49:11.139673+00:00",
+      "last_run_at": "2026-12-28T06:00:19.706778+00:00",
       "last_change_at": "2026-12-27T06:04:12.787438+00:00",
-      "last_status": "ok",
-      "last_error": null
+      "last_status": "error",
+      "last_error": "POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE"
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-27T19:49:11.318677+00:00",
+      "last_run_at": "2026-12-28T06:00:27.864779+00:00",
       "last_change_at": "2026-12-27T06:04:13.016869+00:00",
-      "last_status": "ok",
-      "last_error": null
+      "last_status": "error",
+      "last_error": "POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE"
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-27T19:49:11.438225+00:00",
+      "last_run_at": "2026-12-28T06:00:36.055883+00:00",
       "last_change_at": "2026-12-27T06:04:13.180611+00:00",
-      "last_status": "ok",
-      "last_error": null
+      "last_status": "error",
+      "last_error": "POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE"
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-27T19:49:11.483624+00:00",
+      "last_run_at": "2026-12-28T06:00:44.277593+00:00",
       "last_change_at": "2026-12-27T06:04:13.229191+00:00",
-      "last_status": "ok",
-      "last_error": null
+      "last_status": "error",
+      "last_error": "POST https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token returned HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE"
     },
     "sleep_summaries": {
       "endpoint": "sleep_summaries",
-      "last_run_at": "2026-12-27T19:34:01.345640+00:00",
+      "last_run_at": "2026-12-28T04:04:07.419328+00:00",
       "last_change_at": "2026-12-27T06:34:10.571860+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "hrv_summaries": {
       "endpoint": "hrv_summaries",
-      "last_run_at": "2026-12-27T19:34:01.395240+00:00",
+      "last_run_at": "2026-12-28T04:04:07.468579+00:00",
       "last_change_at": "2026-12-27T06:34:10.615538+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "steps": {
       "endpoint": "steps",
-      "last_run_at": "2026-12-27T19:34:01.448761+00:00",
+      "last_run_at": "2026-12-28T04:04:07.520624+00:00",
       "last_change_at": "2026-12-27T06:34:10.657330+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "stress": {
       "endpoint": "stress",
-      "last_run_at": "2026-12-27T19:34:01.497695+00:00",
+      "last_run_at": "2026-12-28T04:04:07.567121+00:00",
       "last_change_at": "2026-12-27T06:34:10.697395+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "weight": {
       "endpoint": "weight",
-      "last_run_at": "2026-12-27T19:34:01.552514+00:00",
+      "last_run_at": "2026-12-28T04:04:07.624347+00:00",
       "last_change_at": "2026-12-27T06:34:10.790204+00:00",
       "last_status": "ok",
       "last_error": null
