@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-30T22:57:02.381666+00:00",
-  "generated_local": "2026-12-30T16:57:02.381693-06:00",
+  "generated_at": "2026-12-30T23:32:25.747933+00:00",
+  "generated_local": "2026-12-30T17:32:25.747965-06:00",
   "latest": {
+    "calories_total": {
+      "label": "Calories",
+      "unit": "kcal",
+      "value": 338.0,
+      "measured_date": "2026-12-30",
+      "retrieved_at": "2026-12-30T23:32:25.035571+00:00",
+      "source": "daily_summaries",
+      "freshness": "fresh"
+    },
     "stress_avg": {
       "label": "Stress avg",
       "unit": "/100",
@@ -108,15 +117,6 @@
       "measured_date": "2026-12-29",
       "retrieved_at": "2026-12-30T21:41:39.104792+00:00",
       "source": "heart_rate_daily",
-      "freshness": "stale"
-    },
-    "calories_total": {
-      "label": "Calories",
-      "unit": "kcal",
-      "value": 2230.0,
-      "measured_date": "2026-12-29",
-      "retrieved_at": "2026-12-30T21:41:38.910260+00:00",
-      "source": "daily_summaries",
       "freshness": "stale"
     },
     "body_battery_min": {
@@ -1284,10 +1284,6 @@
     ],
     "calories_total": [
       [
-        "2026-11-30",
-        2701.0
-      ],
-      [
         "2026-12-01",
         2628.0
       ],
@@ -1402,10 +1398,25 @@
       [
         "2026-12-29",
         2230.0
+      ],
+      [
+        "2026-12-30",
+        338.0
       ]
     ]
   },
   "activities": [
+    {
+      "activity_id": 25561062537,
+      "start_time": "2026-12-30T16:07:06.0",
+      "activity_type": "strength_training",
+      "activity_name": "Gravl",
+      "distance_m": null,
+      "duration_s": 3977.44,
+      "calories": 441,
+      "avg_hr": 114.0,
+      "max_hr": 143.0
+    },
     {
       "activity_id": 25477890051,
       "start_time": "2026-12-22T14:57:23.0",
@@ -1504,52 +1515,41 @@
       "calories": 237,
       "avg_hr": 92.0,
       "max_hr": 144.0
-    },
-    {
-      "activity_id": 25323101225,
-      "start_time": "2026-12-07T11:30:16.0",
-      "activity_type": "strength_training",
-      "activity_name": "Gravl",
-      "distance_m": null,
-      "duration_s": 3844.037,
-      "calories": 505,
-      "avg_hr": 123.0,
-      "max_hr": 156.0
     }
   ],
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2026-12-30T22:57:01.684962+00:00",
-      "last_change_at": "2026-12-30T21:41:38.924624+00:00",
+      "last_run_at": "2026-12-30T23:32:25.037587+00:00",
+      "last_change_at": "2026-12-30T23:32:25.037587+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2026-12-30T22:57:01.951528+00:00",
+      "last_run_at": "2026-12-30T23:32:25.159243+00:00",
       "last_change_at": "2026-12-30T21:41:39.211193+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2026-12-30T22:57:02.136327+00:00",
+      "last_run_at": "2026-12-30T23:32:25.426714+00:00",
       "last_change_at": "2026-12-30T21:41:39.467887+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2026-12-30T22:57:02.255337+00:00",
-      "last_change_at": "2026-12-30T21:41:39.700738+00:00",
+      "last_run_at": "2026-12-30T23:32:25.502285+00:00",
+      "last_change_at": "2026-12-30T23:32:25.502285+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2026-12-30T22:57:02.312138+00:00",
-      "last_change_at": "2026-12-30T06:00:03.611945+00:00",
+      "last_run_at": "2026-12-30T23:32:25.578917+00:00",
+      "last_change_at": "2026-12-30T23:32:25.578917+00:00",
       "last_status": "ok",
       "last_error": null
     },
