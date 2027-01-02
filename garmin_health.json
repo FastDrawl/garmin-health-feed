@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T07:33:08.892167+00:00",
-  "generated_local": "2027-01-02T01:33:08.892186-06:00",
+  "generated_at": "2027-01-02T08:03:15.545201+00:00",
+  "generated_local": "2027-01-02T02:03:15.545229-06:00",
   "latest": {
     "step_goal": {
       "label": "step_goal",
@@ -18,7 +18,7 @@
       "measured_date": "2027-01-01",
       "retrieved_at": "2027-01-02T06:58:11.971310+00:00",
       "source": "spo2_daily",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     "calories_total": {
       "label": "Calories",
@@ -27,7 +27,7 @@
       "measured_date": "2027-01-01",
       "retrieved_at": "2027-01-02T06:58:11.715191+00:00",
       "source": "daily_summaries",
-      "freshness": "fresh"
+      "freshness": "stale"
     },
     "stress_avg": {
       "label": "Stress avg",
@@ -1520,35 +1520,35 @@
   "endpoints": {
     "daily_summaries": {
       "endpoint": "daily_summaries",
-      "last_run_at": "2027-01-02T07:33:07.921937+00:00",
+      "last_run_at": "2027-01-02T08:03:15.028698+00:00",
       "last_change_at": "2027-01-02T06:58:11.717204+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "heart_rate_daily": {
       "endpoint": "heart_rate_daily",
-      "last_run_at": "2027-01-02T07:33:08.082128+00:00",
+      "last_run_at": "2027-01-02T08:03:15.211000+00:00",
       "last_change_at": "2027-01-02T06:58:11.876058+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "spo2_daily": {
       "endpoint": "spo2_daily",
-      "last_run_at": "2027-01-02T07:33:08.312846+00:00",
+      "last_run_at": "2027-01-02T08:03:15.362754+00:00",
       "last_change_at": "2027-01-02T06:58:12.030680+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "body_battery": {
       "endpoint": "body_battery",
-      "last_run_at": "2027-01-02T07:33:08.431693+00:00",
+      "last_run_at": "2027-01-02T08:03:15.446856+00:00",
       "last_change_at": "2027-01-02T06:58:12.148660+00:00",
       "last_status": "ok",
       "last_error": null
     },
     "activities": {
       "endpoint": "activities",
-      "last_run_at": "2027-01-02T07:33:08.467256+00:00",
+      "last_run_at": "2027-01-02T08:03:15.493524+00:00",
       "last_change_at": "2027-01-02T06:11:56.743439+00:00",
       "last_status": "ok",
       "last_error": null
